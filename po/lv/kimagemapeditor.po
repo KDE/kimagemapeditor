@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Maris Nartiss <maris.kde@gmail.com>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kimagemapeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2024-11-01 16:10+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -44,7 +45,7 @@ msgstr "Priekšskatījums"
 #: imagemapchoosedialog.cpp:46
 #, kde-format
 msgid "Choose Map & Image to Edit"
-msgstr "Izvēlēties attēlu un karti rediģēšanai"
+msgstr "Izvēlieties karti un attēlu rediģēšanai"
 
 #: imagemapchoosedialog.cpp:55
 #, kde-format
@@ -89,7 +90,7 @@ msgstr "Attēli"
 #: imageslistview.cpp:57
 #, kde-format
 msgid "Usemap"
-msgstr "Izmantojuma karte"
+msgstr "Usemap"
 
 #: kimagemapeditor.cpp:107 kimagemapeditor.cpp:140 mapslistview.cpp:37
 #, kde-format
@@ -132,7 +133,7 @@ msgstr "Saglabāt HTML datni"
 msgid ""
 "<h3>Close File</h3>Click this to <em>close</em> the currently open HTML file."
 msgstr ""
-"<h3>Aizvērt datni</h3>Klikšķiniet, lai<em>aizvērtu</em> šobrīd atvērto HTML "
+"<h3>Aizvērt datni</h3>Klikšķiniet, lai <em>aizvērtu</em> šobrīd atvērto HTML "
 "datni."
 
 #: kimagemapeditor.cpp:472
@@ -446,22 +447,22 @@ msgstr "Samazināt augstumu"
 #: kimagemapeditor.cpp:709
 #, kde-format
 msgid "Bring to Front"
-msgstr "Izvilkt priekšā"
+msgstr "Novietot priekšplānā"
 
 #: kimagemapeditor.cpp:713
 #, kde-format
 msgid "Send to Back"
-msgstr "Aizvilkt aizmugurē"
+msgstr "Novietot fonā"
 
 #: kimagemapeditor.cpp:717
 #, kde-format
 msgid "Bring Forward One"
-msgstr "Izvilkt vienu uz priekšu"
+msgstr "Pārvietot vienu līmeni uz priekšu"
 
 #: kimagemapeditor.cpp:720
 #, kde-format
 msgid "Send Back One"
-msgstr "Aizvilkt vienu uz aizmuguri"
+msgstr "Pārvietot vienu līmeni atpakaļ"
 
 #: kimagemapeditor.cpp:730
 #, kde-format
@@ -523,7 +524,7 @@ msgstr "Ievadiet kartes nosaukumu:"
 #: kimagemapeditor.cpp:1567
 #, kde-format
 msgid "The name <em>%1</em> already exists."
-msgstr "Šāds nosaukums <em>%1</em> jau pastāv."
+msgstr "Nosaukums <em>%1</em> jau pastāv."
 
 #: kimagemapeditor.cpp:1579
 #, kde-format
@@ -567,8 +568,8 @@ msgid ""
 "<qt>The file <i>%1</i> could not be saved, because you do not have the "
 "required write permissions.</qt>"
 msgstr ""
-"<qt>Neizdevās saglabāt datni <i>%1</i>, jo jums nav saglabāšanai "
-"nepieciešamo atļauju.</qt>"
+"<qt>Neizdevās saglabāt datni <i>%1</i>, jo jums nav nepieciešamo rakstīšanas "
+"atļauju.</qt>"
 
 #: kimagemapeditor.cpp:2699
 #, kde-format
@@ -576,8 +577,8 @@ msgid ""
 "<qt>Are you sure you want to delete the map <i>%1</i>? <br /><b>There is no "
 "way to undo this.</b></qt>"
 msgstr ""
-"<qt>Vai tiešām vēlaties dzēst karti <i>%1</i>? <br /><b>To nebūs iespējams "
-"atgūt.</b></qt>"
+"<qt>Vai tiešām vēlaties dzēst karti <i>%1</i>? <br /><b>Šo darbību nevarēs "
+"atsaukt.</b></qt>"
 
 #: kimagemapeditor.cpp:2701
 #, kde-format
@@ -810,7 +811,7 @@ msgstr "&Virsraksts:"
 #: kimedialogs.cpp:299 kimedialogs.cpp:536
 #, kde-format
 msgid "On"
-msgstr "Uz"
+msgstr "Ieslēgts"
 
 #: kimedialogs.cpp:303
 #, kde-format
@@ -825,22 +826,22 @@ msgstr "Klikšķinot:"
 #: kimedialogs.cpp:328
 #, kde-format
 msgid "OnDblClick:"
-msgstr "Ar daubultklikšķi:"
+msgstr "Dubultklikšķinot:"
 
 #: kimedialogs.cpp:329
 #, kde-format
 msgid "OnMouseDown:"
-msgstr "Velkot peli lejup:"
+msgstr "Nospiežot peles pogu:"
 
 #: kimedialogs.cpp:330
 #, kde-format
 msgid "OnMouseUp:"
-msgstr "Velkot peli augšup:"
+msgstr "Atlaižot peles pogu:"
 
 #: kimedialogs.cpp:331
 #, kde-format
 msgid "OnMouseOver:"
-msgstr "Pāliekot peli pāri:"
+msgstr "Virzot peli pāri:"
 
 #: kimedialogs.cpp:332
 #, kde-format
@@ -850,7 +851,7 @@ msgstr "Kustinot peli:"
 #: kimedialogs.cpp:333
 #, kde-format
 msgid "OnMouseOut:"
-msgstr "Izvelkot peli laukā:"
+msgstr "Izvirzot peli ārpusē:"
 
 #: kimedialogs.cpp:341
 #, kde-format
@@ -865,7 +866,7 @@ msgstr "Atlase"
 #: kimedialogs.cpp:382
 #, kde-format
 msgid "&General"
-msgstr "&Pamata"
+msgstr "V&ispārīgi"
 
 #: kimedialogs.cpp:389
 #, kde-format
@@ -905,7 +906,7 @@ msgstr "Atsa&ukšanas ierobežojums:"
 #: kimedialogs.cpp:534
 #, kde-format
 msgid "&Redo limit:"
-msgstr "A&tatsaukšanas ierobežojums:"
+msgstr "A&tkārtošanas ierobežojums:"
 
 #: kimedialogs.cpp:538
 #, kde-format
@@ -940,7 +941,7 @@ msgstr "HTML attēlkaršu redaktors"
 #: main.cpp:36
 #, kde-format
 msgid "(c) 2001-2007 Jan Schaefer"
-msgstr "(c) 2001—2007 Jan Schaefer"
+msgstr "(c) 2001–2007 Jan Schaefer"
 
 #: main.cpp:38
 #, kde-format
@@ -1000,7 +1001,7 @@ msgstr "Franču tulkojums"
 #: main.cpp:56
 #, kde-format
 msgid "Write HTML-Code to stdout on exit"
-msgstr "Beidzot darbu, izdrukāt HTML kodu uz „stdoit“"
+msgstr "Beidzot darbu, izvadīt HTML kodu uz „stdout“"
 
 #: main.cpp:57
 #, kde-format

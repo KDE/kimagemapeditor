@@ -1,0 +1,1015 @@
+# translation of kimagemapeditor.po to Serbian
+# Chusslove Illich <caslav.ilic@gmx.net>, 2004, 2005.
+# Slobodan Simic <slsimic@gmail.com>, 2005.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: kimagemapeditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.10.2\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Часлав Илић,Немања Хиршл"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "caslav.ilic@gmx.net,nemhirsl@gmail.com"
+
+#: arealistview.cpp:43 kimagemapeditor.cpp:106 kimagemapeditor.cpp:139
+#, kde-format
+msgid "Areas"
+msgstr "Области"
+
+#: arealistview.cpp:44 kimedialogs.cpp:593
+#, kde-format
+msgid "Preview"
+msgstr "Преглед"
+
+#: imagemapchoosedialog.cpp:46
+#, kde-format
+msgid "Choose Map & Image to Edit"
+msgstr "Изаберите мапу и слику за уређивање"
+
+#: imagemapchoosedialog.cpp:55
+#, kde-format
+msgid "Select an image and/or a map that you want to edit"
+msgstr "Изаберите слику и/или мапу коју желите да уређујете"
+
+#: imagemapchoosedialog.cpp:67
+#, kde-format
+msgid "&Maps"
+msgstr "&Мапе"
+
+#: imagemapchoosedialog.cpp:79
+#, kde-format
+msgid "Image Preview"
+msgstr "Преглед слике"
+
+#: imagemapchoosedialog.cpp:104
+#, kde-format
+msgid "No maps found"
+msgstr "Ниједна мапа није нађена"
+
+#: imagemapchoosedialog.cpp:140
+#, kde-format
+msgid "No images found"
+msgstr "Ниједна слика није нађена"
+
+#: imagemapchoosedialog.cpp:153
+#, kde-format
+msgid "&Images"
+msgstr "&Слике"
+
+#: imagemapchoosedialog.cpp:162
+#, kde-format
+msgid "Path"
+msgstr "Путања"
+
+#: imageslistview.cpp:56 kimagemapeditor.cpp:108 kimagemapeditor.cpp:141
+#, kde-format
+msgid "Images"
+msgstr "Слике"
+
+#: imageslistview.cpp:57
+#, kde-format
+msgid "Usemap"
+msgstr "Usemap"
+
+#: kimagemapeditor.cpp:107 kimagemapeditor.cpp:140 mapslistview.cpp:37
+#, kde-format
+msgid "Maps"
+msgstr "Мапе"
+
+#: kimagemapeditor.cpp:258 mapslistview.cpp:166
+#, kde-format
+msgid "unnamed"
+msgstr "неименовано"
+
+#: kimagemapeditor.cpp:454
+#, kde-format
+msgid ""
+"<h3>Open File</h3>Click this to <em>open</em> a new picture or HTML file."
+msgstr ""
+"<h3>Отвори фајл</h3>Кликните овдје да бисте <em>отворили</em> нову слику или "
+"ХТМЛ фајл."
+
+#: kimagemapeditor.cpp:455
+#, kde-format
+msgid "Open new picture or HTML file"
+msgstr "Отвори нову слику или ХТМЛ фајл"
+
+#: kimagemapeditor.cpp:462
+#, kde-format
+msgid ""
+"<h3>Save File</h3>Click this to <em>save</em> the changes to the HTML file."
+msgstr ""
+"<h3>Сачувај фајл</h3>Кликните овдје да бисте <em>сачували</em> измјене у "
+"ХТМЛ фајлу."
+
+#: kimagemapeditor.cpp:463
+#, kde-format
+msgid "Save HTML file"
+msgstr "Сачувај ХТМЛ фајл"
+
+#: kimagemapeditor.cpp:471
+#, kde-format
+msgid ""
+"<h3>Close File</h3>Click this to <em>close</em> the currently open HTML file."
+msgstr ""
+"<h3>Затвори фајл</h3>Кликните овдје да бисте <em>затворили</em> тренутно "
+"отворен ХТМЛ фајл."
+
+#: kimagemapeditor.cpp:472
+#, kde-format
+msgid "Close HTML file"
+msgstr "Затвори ХТМЛ фајл"
+
+#: kimagemapeditor.cpp:476
+#, kde-format
+msgid "<h3>Copy</h3>Click this to <em>copy</em> the selected area."
+msgstr ""
+"<h3>Копирај</h3>Кликните овдје да бисте <em>копирали</em> изабрану област."
+
+#: kimagemapeditor.cpp:482
+#, kde-format
+msgid "<h3>Cut</h3>Click this to <em>cut</em> the selected area."
+msgstr ""
+"<h3>Исијеци</h3>Кликните овдје да бисте <em>исјекли</em> изабрану област."
+
+#: kimagemapeditor.cpp:488
+#, kde-format
+msgid "<h3>Paste</h3>Click this to <em>paste</em> the copied area."
+msgstr ""
+"<h3>Налијепи</h3>Кликните овдје да бисте <em>налијепили</em> копирану област."
+
+#: kimagemapeditor.cpp:495 kimagemapeditor.cpp:2701
+#, kde-format
+msgid "&Delete"
+msgstr "&Обриши"
+
+#: kimagemapeditor.cpp:499
+#, kde-format
+msgid "<h3>Delete</h3>Click this to <em>delete</em> the selected area."
+msgstr ""
+"<h3>Обриши</h3>Кликните овдје да бисте <em>обрисали</em> изабрану област."
+
+#: kimagemapeditor.cpp:509
+#, kde-format
+msgid "Pr&operties"
+msgstr "&Својства"
+
+#: kimagemapeditor.cpp:520
+#, kde-format
+msgid "Zoom"
+msgstr "Увеличање"
+
+#: kimagemapeditor.cpp:523
+#, kde-format
+msgid "<h3>Zoom</h3>Choose the desired zoom level."
+msgstr "<h3>Увеличање</h3>Изаберите жељени ниво увеличања."
+
+#: kimagemapeditor.cpp:526
+#, kde-format
+msgid "25%"
+msgstr "25%"
+
+#: kimagemapeditor.cpp:527
+#, kde-format
+msgid "50%"
+msgstr "50%"
+
+#: kimagemapeditor.cpp:528
+#, kde-format
+msgid "100%"
+msgstr "100%"
+
+#: kimagemapeditor.cpp:529
+#, kde-format
+msgid "150%"
+msgstr "150%"
+
+#: kimagemapeditor.cpp:530
+#, kde-format
+msgid "200%"
+msgstr "200%"
+
+#: kimagemapeditor.cpp:531
+#, kde-format
+msgid "250%"
+msgstr "250%"
+
+#: kimagemapeditor.cpp:532
+#, kde-format
+msgid "300%"
+msgstr "300%"
+
+#: kimagemapeditor.cpp:533
+#, kde-format
+msgid "500%"
+msgstr "500%"
+
+#: kimagemapeditor.cpp:534
+#, kde-format
+msgid "750%"
+msgstr "750%"
+
+#: kimagemapeditor.cpp:535
+#, kde-format
+msgid "1000%"
+msgstr "1000%"
+
+#: kimagemapeditor.cpp:540
+#, kde-format
+msgid "Highlight Areas"
+msgstr "Истакни области"
+
+#: kimagemapeditor.cpp:546
+#, kde-format
+msgid "Show Alt Tag"
+msgstr "Прикажи ознаку alt"
+
+#: kimagemapeditor.cpp:549
+#, kde-format
+msgid "Map &Name..."
+msgstr "&Име мапе..."
+
+#: kimagemapeditor.cpp:553
+#, kde-format
+msgid "Ne&w Map..."
+msgstr "&Нова мапа..."
+
+#: kimagemapeditor.cpp:556
+#, kde-format
+msgid "Create a new map"
+msgstr "Направи нову мапу"
+
+#: kimagemapeditor.cpp:558
+#, kde-format
+msgid "D&elete Map"
+msgstr "&Обриши мапу"
+
+#: kimagemapeditor.cpp:561
+#, kde-format
+msgid "Delete the current active map"
+msgstr "Обриши тренутно активну мапу"
+
+#: kimagemapeditor.cpp:563
+#, kde-format
+msgid "Edit &Default Area..."
+msgstr "Уреди &подразумијевану област..."
+
+#: kimagemapeditor.cpp:566
+#, kde-format
+msgid "Edit the default area of the current active map"
+msgstr "Уреди подразумијевану област тренутно активне мапе"
+
+#: kimagemapeditor.cpp:568
+#, kde-format
+msgid "&Preview"
+msgstr "Пре&глед"
+
+#: kimagemapeditor.cpp:571
+#, kde-format
+msgid "Show a preview"
+msgstr "Прикажи преглед"
+
+#. i18n: ectx: Menu (images)
+#: kimagemapeditor.cpp:574 kimagemapeditorpartui.rc:61
+#, kde-format
+msgid "&Image"
+msgstr "&Слика"
+
+#: kimagemapeditor.cpp:576
+#, kde-format
+msgid "Add Image..."
+msgstr "Додај слику..."
+
+#: kimagemapeditor.cpp:579
+#, kde-format
+msgid "Add a new image"
+msgstr "Додај нову слику"
+
+#: kimagemapeditor.cpp:581
+#, kde-format
+msgid "Remove Image"
+msgstr "Уклони слику"
+
+#: kimagemapeditor.cpp:584
+#, kde-format
+msgid "Remove the current visible image"
+msgstr "Уклони тренутно видљиву слику"
+
+#: kimagemapeditor.cpp:586
+#, kde-format
+msgid "Edit Usemap..."
+msgstr "Уреди usemap..."
+
+#: kimagemapeditor.cpp:589
+#, kde-format
+msgid "Edit the usemap tag of the current visible image"
+msgstr "Уреди ознаку usemap тренутно видљиве слике"
+
+#: kimagemapeditor.cpp:591
+#, kde-format
+msgid "Show &HTML"
+msgstr "Прикажи &ХТМЛ"
+
+#: kimagemapeditor.cpp:598
+#, kde-format
+msgid "&Selection"
+msgstr "&Избор"
+
+#: kimagemapeditor.cpp:602
+#, kde-format
+msgid "<h3>Selection</h3>Click this to select areas."
+msgstr "<h3>Избор</h3>Кликните овдје да бисте изабрали области."
+
+#: kimagemapeditor.cpp:608
+#, kde-format
+msgid "&Circle"
+msgstr "&Круг"
+
+#: kimagemapeditor.cpp:613
+#, kde-format
+msgid "<h3>Circle</h3>Click this to start drawing a circle."
+msgstr "<h3>Круг</h3>Кликните овдје да бисте почели цртање круга."
+
+#: kimagemapeditor.cpp:618
+#, kde-format
+msgid "&Rectangle"
+msgstr "&Правоугаоник"
+
+#: kimagemapeditor.cpp:622
+#, kde-format
+msgid "<h3>Rectangle</h3>Click this to start drawing a rectangle."
+msgstr ""
+"<h3>Правоугаоник</h3>Кликните овдје да бисте почели цртање правоугаоника."
+
+#: kimagemapeditor.cpp:627
+#, kde-format
+msgid "&Polygon"
+msgstr "П&олигон"
+
+#: kimagemapeditor.cpp:631
+#, kde-format
+msgid "<h3>Polygon</h3>Click this to start drawing a polygon."
+msgstr "<h3>Полигон</h3>Кликните овдје да бисте почели цртање полигона."
+
+#: kimagemapeditor.cpp:636
+#, kde-format
+msgid "&Freehand Polygon"
+msgstr "Полигон &слободном руком"
+
+#: kimagemapeditor.cpp:640
+#, kde-format
+msgid "<h3>Freehandpolygon</h3>Click this to start drawing a freehand polygon."
+msgstr ""
+"<h3>Полигон слободном руком</h3>Кликните овдје да бисте почели цртање "
+"полигона слободном руком."
+
+#: kimagemapeditor.cpp:645
+#, kde-format
+msgid "&Add Point"
+msgstr "&Додај тачку"
+
+#: kimagemapeditor.cpp:649
+#, kde-format
+msgid "<h3>Add Point</h3>Click this to add points to a polygon."
+msgstr "<h3>Додај тачку</h3>Кликните овдје да бисте додали тачке полигону."
+
+#: kimagemapeditor.cpp:654
+#, kde-format
+msgid "&Remove Point"
+msgstr "&Уклони тачку"
+
+#: kimagemapeditor.cpp:659
+#, kde-format
+msgid "<h3>Remove Point</h3>Click this to remove points from a polygon."
+msgstr ""
+"<h3>Уклони тачку</h3>Кликните овдје да бисте уклонили тачке из полигона."
+
+#: kimagemapeditor.cpp:663
+#, kde-format
+msgid "Cancel Drawing"
+msgstr "Откажи цртање"
+
+#: kimagemapeditor.cpp:668
+#, kde-format
+msgid "Move Left"
+msgstr "Помјери улијево"
+
+#: kimagemapeditor.cpp:674
+#, kde-format
+msgid "Move Right"
+msgstr "Помјери удесно"
+
+#: kimagemapeditor.cpp:679
+#, kde-format
+msgid "Move Up"
+msgstr "Помјери нагоре"
+
+#: kimagemapeditor.cpp:684
+#, kde-format
+msgid "Move Down"
+msgstr "Помјери надоље"
+
+#: kimagemapeditor.cpp:689
+#, kde-format
+msgid "Increase Width"
+msgstr "Повећај ширину"
+
+#: kimagemapeditor.cpp:694
+#, kde-format
+msgid "Decrease Width"
+msgstr "Смањи ширину"
+
+#: kimagemapeditor.cpp:699
+#, kde-format
+msgid "Increase Height"
+msgstr "Повећај висину"
+
+#: kimagemapeditor.cpp:704
+#, kde-format
+msgid "Decrease Height"
+msgstr "Смањи висину"
+
+#: kimagemapeditor.cpp:709
+#, kde-format
+msgid "Bring to Front"
+msgstr "Доведи испред свега"
+
+#: kimagemapeditor.cpp:713
+#, kde-format
+msgid "Send to Back"
+msgstr "Пошаљи иза свега"
+
+#: kimagemapeditor.cpp:717
+#, kde-format
+msgid "Bring Forward One"
+msgstr "Помјери за један напријед"
+
+#: kimagemapeditor.cpp:720
+#, kde-format
+msgid "Send Back One"
+msgstr "Помјери за један назад"
+
+#: kimagemapeditor.cpp:730
+#, kde-format
+msgid "Configure KImageMapEditor..."
+msgstr "Подеси К‑уређивач мапе слике..."
+
+#: kimagemapeditor.cpp:739
+#, kde-format
+msgid "Show Area List"
+msgstr "Прикажи листу области"
+
+#: kimagemapeditor.cpp:744
+#, kde-format
+msgid "Show Map List"
+msgstr "Прикажи листу мапа"
+
+#: kimagemapeditor.cpp:748
+#, kde-format
+msgid "Show Image List"
+msgstr "Прикажи листу слика"
+
+#. i18n(" Cursor")+" : x: 0 ,y: 0",STATUS_CURSOR);
+#. i18n(" Selection")+" : - ",STATUS_SELECTION);
+#: kimagemapeditor.cpp:763
+#, kde-format
+msgid " Selection: -  Cursor: x: 0, y: 0 "
+msgstr " Избор: -  Показивач: x: 0, y: 0 "
+
+#: kimagemapeditor.cpp:847
+#, kde-format
+msgid " Cursor: x: %1, y: %2 "
+msgstr " Показивач: x: %1, y: %2 "
+
+#: kimagemapeditor.cpp:855 kimagemapeditor.cpp:868
+#, kde-format
+msgid " Selection: x: %1, y: %2, w: %3, h: %4 "
+msgstr " Избор: x: %1, y: %2, ш: %3, в: %4 "
+
+#: kimagemapeditor.cpp:860
+#, kde-format
+msgid " Selection: - "
+msgstr " Избор: - "
+
+#: kimagemapeditor.cpp:913
+#, kde-format
+msgid "Drop an image or HTML file"
+msgstr "Испустите слику или ХТМЛ фајл"
+
+#: kimagemapeditor.cpp:1562
+#, kde-format
+msgid "Enter Map Name"
+msgstr "Унесите име мапе"
+
+#: kimagemapeditor.cpp:1562
+#, kde-format
+msgid "Enter the name of the map:"
+msgstr "Унесите име за мапу:"
+
+#: kimagemapeditor.cpp:1567
+#, kde-format
+msgid "The name <em>%1</em> already exists."
+msgstr "Име <em>%1</em> већ постоји."
+
+#: kimagemapeditor.cpp:1579
+#, kde-format
+msgid "HTML Code of Map"
+msgstr "ХТМЛ кôд мапе"
+
+#: kimagemapeditor.cpp:1629
+#, kde-format
+msgid "Choose File to Open"
+msgstr "Изаберите фајл за отварање"
+
+#: kimagemapeditor.cpp:1630 kimeshell.cpp:201
+#, kde-format
+msgid ""
+"Web File (*.png *.jpg *.jpeg *.gif *.htm *.html);;Images (*.png *.jpg *.jpeg "
+"*.gif *.bmp *.xbm *.xpm *.pnm *.mng);;HTML Files (*.htm *.html);;All Files "
+"(*)"
+msgstr ""
+"веб фајлови (*.png *.jpg *.jpeg *.gif *.htm *.html);;слике (*.png *.jpg *."
+"jpeg *.gif *.bmp *.xbm *.xpm *.pnm *.mng);;ХТМЛ фајлови (*.htm *.html);;сви "
+"фајлови (*)"
+
+#: kimagemapeditor.cpp:1668
+#, kde-format
+msgid "HTML File (*.htm *.html);;Text File (*.txt);;All Files (*)"
+msgstr ""
+"ХТМЛ фајлови (*.htm *.html);;текстуални фајлови (*.txt);;сви фајлови (*)"
+
+#: kimagemapeditor.cpp:1688
+#, kde-format
+msgid "<qt>The file <b>%1</b> does not exist.</qt>"
+msgstr "<qt>Фајл <b>%1</b> не постоји.</qt>"
+
+#: kimagemapeditor.cpp:1689
+#, kde-format
+msgid "File Does Not Exist"
+msgstr "Фајл не постоји"
+
+#: kimagemapeditor.cpp:2384
+#, kde-format
+msgid ""
+"<qt>The file <i>%1</i> could not be saved, because you do not have the "
+"required write permissions.</qt>"
+msgstr ""
+"<qt>Фајл <i>%1</i> није могао бити сачуван, зато што немате потребне дозволе "
+"писања.</qt>"
+
+#: kimagemapeditor.cpp:2699
+#, kde-format
+msgid ""
+"<qt>Are you sure you want to delete the map <i>%1</i>? <br /><b>There is no "
+"way to undo this.</b></qt>"
+msgstr ""
+"<qt>Желите ли заиста да обришете мапу <i>%1</i>? <br/><b>Ово се не може "
+"опозвати.</b></qt>"
+
+#: kimagemapeditor.cpp:2701
+#, kde-format
+msgid "Delete Map?"
+msgstr "Да ли да обришем мапу?"
+
+#: kimagemapeditor.cpp:2749
+#, kde-format
+msgid ""
+"<qt>The file <i>%1</i> has been modified.<br />Do you want to save it?</qt>"
+msgstr "<qt>Фајл <i>%1</i> је измијењен.<br/>Желите ли да га сачувате?</qt>"
+
+#: kimagemapeditor.cpp:2833
+#, kde-format
+msgid "Select image"
+msgstr "Избор слике"
+
+#: kimagemapeditor.cpp:2834
+#, kde-format
+msgid ""
+"Images (*.png *.jpg *.jpeg *.gif *.bmp *.xbm *.xpm *.pnm *.mng);;All Files "
+"(*)"
+msgstr ""
+"слике (*.png *.jpg *.jpeg *.gif *.bmp *.xbm *.xpm *.pnm *.mng);;сви фајлови "
+"(*)"
+
+#: kimagemapeditor.cpp:2880
+#, kde-format
+msgid "Enter Usemap"
+msgstr "Унесите usemap"
+
+#: kimagemapeditor.cpp:2881
+#, kde-format
+msgid "Enter the usemap value:"
+msgstr "Унесите вриједност за usemap:"
+
+#. i18n: ectx: Menu (edit)
+#: kimagemapeditorpartui.rc:14
+#, kde-format
+msgid "&Edit"
+msgstr "&Уређивање"
+
+#. i18n: ectx: Menu (view)
+#: kimagemapeditorpartui.rc:31
+#, kde-format
+msgid "&View"
+msgstr "&Приказ"
+
+#. i18n: ectx: Menu (tools)
+#: kimagemapeditorpartui.rc:40
+#, kde-format
+msgid "&Tools"
+msgstr "&Алатке"
+
+#. i18n: ectx: Menu (map)
+#: kimagemapeditorpartui.rc:50
+#, kde-format
+msgid "&Map"
+msgstr "&Мапа"
+
+#. i18n: ectx: Menu (settings)
+#: kimagemapeditorpartui.rc:66
+#, kde-format
+msgid "&Settings"
+msgstr "&Подешавање"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kimagemapeditorpartui.rc:77 kimagemapeditorui.rc:15
+#, kde-format
+msgid "KImageMapEditor Main Toolbar"
+msgstr "Главна трака К‑уређивача мапе слике"
+
+#. i18n: ectx: ToolBar (kImageMapEditorPartDrawToolBar)
+#: kimagemapeditorpartui.rc:96
+#, kde-format
+msgid "KImageMapEditor Draw Toolbar"
+msgstr "Трака за цртање К‑уређивача мапе слике"
+
+#. i18n: ectx: Menu (file)
+#: kimagemapeditorui.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Фајл"
+
+#: kimearea.cpp:142
+#, kde-format
+msgid "noname"
+msgstr "безимено"
+
+#: kimearea.cpp:1401
+#, kde-format
+msgid "Number of Areas"
+msgstr "Број области"
+
+#: kimearea.h:229 kimedialogs.cpp:360
+#, kde-format
+msgid "Rectangle"
+msgstr "Правоугаоник"
+
+#: kimearea.h:252 kimedialogs.cpp:361
+#, kde-format
+msgid "Circle"
+msgstr "Круг"
+
+#: kimearea.h:278 kimedialogs.cpp:362
+#, kde-format
+msgid "Polygon"
+msgstr "Полигон"
+
+#: kimearea.h:302 kimedialogs.cpp:387
+#, kde-format
+msgid "Default"
+msgstr "Подразумијевана"
+
+#: kimecommands.cpp:26
+#, kde-format
+msgid "Cut %1"
+msgstr "Исијеци %1"
+
+#: kimecommands.cpp:70
+#, kde-format
+msgid "Delete %1"
+msgstr "Обриши %1"
+
+#: kimecommands.cpp:74
+#, kde-format
+msgid "Paste %1"
+msgstr "Налијепи %1"
+
+#: kimecommands.cpp:113
+#, kde-format
+msgid "Move %1"
+msgstr "Помјери %1"
+
+#: kimecommands.cpp:169
+#, kde-format
+msgid "Resize %1"
+msgstr "Промијени величину: %1"
+
+#: kimecommands.cpp:210
+#, kde-format
+msgid "Add point to %1"
+msgstr "Додај тачку: %1"
+
+#: kimecommands.cpp:254
+#, kde-format
+msgid "Remove point from %1"
+msgstr "Уклони тачку: %1"
+
+#: kimecommands.cpp:301
+#, kde-format
+msgid "Create %1"
+msgstr "Направи %1"
+
+#: kimedialogs.cpp:75
+#, kde-format
+msgid "Top &X:"
+msgstr "X при &врху:"
+
+#: kimedialogs.cpp:82
+#, kde-format
+msgid "Top &Y:"
+msgstr "Y &при врху:"
+
+#: kimedialogs.cpp:89
+#, kde-format
+msgid "&Width:"
+msgstr "Ш&ирина:"
+
+#: kimedialogs.cpp:96
+#, kde-format
+msgid "Hei&ght:"
+msgstr "Ви&сина:"
+
+#: kimedialogs.cpp:118
+#, kde-format
+msgid "Center &X:"
+msgstr "X у &центру:"
+
+#: kimedialogs.cpp:125
+#, kde-format
+msgid "Center &Y:"
+msgstr "Y у ц&ентру:"
+
+#: kimedialogs.cpp:132
+#, kde-format
+msgid "&Radius:"
+msgstr "&Полупречник:"
+
+#: kimedialogs.cpp:165
+#, kde-format
+msgid "Add"
+msgstr "Додај"
+
+#: kimedialogs.cpp:168
+#, kde-format
+msgid "Remove"
+msgstr "Уклони"
+
+#: kimedialogs.cpp:243
+#, kde-format
+msgid "Top &X"
+msgstr "X при &врху"
+
+#: kimedialogs.cpp:251
+#, kde-format
+msgid "Top &Y"
+msgstr "Y &при врху"
+
+#: kimedialogs.cpp:284
+#, kde-format
+msgid "&HREF:"
+msgstr "&HREF:"
+
+#: kimedialogs.cpp:290
+#, kde-format
+msgid "Alt. &Text:"
+msgstr "Алт. &текст:"
+
+#: kimedialogs.cpp:293
+#, kde-format
+msgid "Tar&get:"
+msgstr "&Циљ:"
+
+#: kimedialogs.cpp:296
+#, kde-format
+msgid "Tit&le:"
+msgstr "&Наслов:"
+
+#: kimedialogs.cpp:299 kimedialogs.cpp:536
+#, kde-format
+msgid "On"
+msgstr "Укључено"
+
+#: kimedialogs.cpp:303
+#, kde-format
+msgid "Enable default map"
+msgstr "Укључи подразумијевану мапу"
+
+#: kimedialogs.cpp:327
+#, kde-format
+msgid "OnClick:"
+msgstr "При клику:"
+
+#: kimedialogs.cpp:328
+#, kde-format
+msgid "OnDblClick:"
+msgstr "При двоклику:"
+
+#: kimedialogs.cpp:329
+#, kde-format
+msgid "OnMouseDown:"
+msgstr "При стиску:"
+
+#: kimedialogs.cpp:330
+#, kde-format
+msgid "OnMouseUp:"
+msgstr "При отпуштању:"
+
+#: kimedialogs.cpp:331
+#, kde-format
+msgid "OnMouseOver:"
+msgstr "При преласку:"
+
+#: kimedialogs.cpp:332
+#, kde-format
+msgid "OnMouseMove:"
+msgstr "При помијерају:"
+
+#: kimedialogs.cpp:333
+#, kde-format
+msgid "OnMouseOut:"
+msgstr "При изласку:"
+
+#: kimedialogs.cpp:341
+#, kde-format
+msgid "Area Tag Editor"
+msgstr "Уређивач ознака области"
+
+#: kimedialogs.cpp:363
+#, kde-format
+msgid "Selection"
+msgstr "Избор"
+
+#: kimedialogs.cpp:382
+#, kde-format
+msgid "&General"
+msgstr "&Опште"
+
+#: kimedialogs.cpp:389
+#, kde-format
+msgid "Coor&dinates"
+msgstr "&Координате"
+
+#: kimedialogs.cpp:391
+#, kde-format
+msgid "&JavaScript"
+msgstr "&јаваскрипт"
+
+#: kimedialogs.cpp:435
+#, kde-format
+msgid "Choose File"
+msgstr "Изаберите фајл"
+
+#: kimedialogs.cpp:435
+#, kde-format
+msgid "All Files (*)"
+msgstr "сви фајлови (*)"
+
+#: kimedialogs.cpp:504
+#, kde-format
+msgid "Preferences"
+msgstr "Поставке"
+
+#: kimedialogs.cpp:518
+#, kde-format
+msgid "&Maximum image preview height:"
+msgstr "&Максимална висина прегледа слике:"
+
+#: kimedialogs.cpp:527
+#, kde-format
+msgid "&Undo limit:"
+msgstr "Ограничење &опозивања:"
+
+#: kimedialogs.cpp:534
+#, kde-format
+msgid "&Redo limit:"
+msgstr "Ограничење &понављања:"
+
+#: kimedialogs.cpp:538
+#, kde-format
+msgid "&Start with last used document"
+msgstr "Почни са посљедње коришћеним &документом"
+
+#: kimeshell.cpp:76
+#, kde-format
+msgid "Could not find kimagemapeditorpart part!"
+msgstr "Не могу да нађем дио kimagemapeditorpart!"
+
+#: kimeshell.cpp:89
+#, kde-format
+msgid "Could not create kimagemapeditorpart part!"
+msgstr "Не могу да направим дио kimagemapeditorpart!"
+
+#: kimeshell.cpp:200
+#, kde-format
+msgid "Choose Picture to Open"
+msgstr "Изаберите слику за отварање"
+
+#: main.cpp:34
+#, kde-format
+msgid "KImageMapEditor"
+msgstr "К‑уређивач мапе слике"
+
+#: main.cpp:35
+#, kde-format
+msgid "An HTML imagemap editor"
+msgstr "Уређивач ХТМЛ сликовних мапа"
+
+#: main.cpp:36
+#, kde-format
+msgid "(c) 2001-2007 Jan Schaefer"
+msgstr "© 2001–2007, Jan Schaefer"
+
+#: main.cpp:38
+#, kde-format
+msgid "Jan Schaefer"
+msgstr "Jan Schaefer"
+
+#: main.cpp:39
+#, kde-format
+msgid "Joerg Jaspert"
+msgstr "Joerg Jaspert"
+
+#: main.cpp:39
+#, kde-format
+msgid "For helping me with the Makefiles, and creating the Debian package"
+msgstr "Зато што ми је помогао са справифајловима, и направио пакет за Дебијан"
+
+#: main.cpp:40
+#, kde-format
+msgid "Aaron Seigo and Michael"
+msgstr "Арон Џ. Сајго и Michael"
+
+#: main.cpp:40
+#, kde-format
+msgid "For helping me fixing --enable-final mode"
+msgstr "Зато што су ми помогли да поправим режим --enable-final"
+
+#: main.cpp:41
+#, kde-format
+msgid "Antonio Crevillen"
+msgstr "Antonio Crevillen"
+
+#: main.cpp:41
+#, kde-format
+msgid "For the Spanish translation"
+msgstr "За превод на шпански"
+
+#: main.cpp:42
+#, kde-format
+msgid "Fabrice Mous"
+msgstr "Fabrice Mous"
+
+#: main.cpp:42
+#, kde-format
+msgid "For the Dutch translation"
+msgstr "За превод на холандски"
+
+#: main.cpp:43
+#, kde-format
+msgid "Germain Chazot"
+msgstr "Germain Chazot"
+
+#: main.cpp:43
+#, kde-format
+msgid "For the French translation"
+msgstr "За превод на француски"
+
+#: main.cpp:56
+#, kde-format
+msgid "Write HTML-Code to stdout on exit"
+msgstr "Испиши ХТМЛ кôд на стд.из. при изласку"
+
+#: main.cpp:57
+#, kde-format
+msgid "File to open"
+msgstr "Фајл за отварање"
